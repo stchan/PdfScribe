@@ -1,4 +1,10 @@
 ## Change log
+#### v1.4.2
+* Ghostscript 10.08, changed x64 required launch message to not supported (Issue [#61](https://github.com/stchan/PdfScribe/issues/61))
+#### v1.4.1
+* Fix for issue #49 (File extension does not match file type) by @MatteoBattilana (Pull request [#50](https://github.com/stchan/PdfScribe/pull/50))
+#### v1.4.0
+* Wix (installer) upgrade, Ghostscript 10.05, x64 CPU required to install
 #### v1.3.2
 * Set GS AutoRotatePages to /None (issue #32)
 #### v1.3.0

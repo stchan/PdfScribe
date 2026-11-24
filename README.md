@@ -1,4 +1,4 @@
-# PdfScribe v1.4.1
+# PdfScribe v1.4.2
 
 PdfScribe is a PDF virtual printer. Check the [releases](https://github.com/stchan/PdfScribe/releases) page to download a prebuilt MSI package.
 
@@ -9,7 +9,7 @@ PdfScribe is a PDF virtual printer. Check the [releases](https://github.com/stch
 
 ## Building from source
 
-Visual Studio 2022 (or later) with the [Heatwave](https://marketplace.visualstudio.com/items?itemName=FireGiant.FireGiantHeatWaveDev17) extension is required to build PdfScribe.
+Visual Studio 2026 (or later) with the [Heatwave](https://marketplace.visualstudio.com/items?itemName=FireGiant.FireGiantHeatWaveDev17) extension is required to build PdfScribe.
 
 PdfScribe links to, and distributes the following third party components:
 
@@ -35,6 +35,8 @@ In the application config file (PdfScribe.exe.config), there are the following s
 * Check repo [issues](https://github.com/stchan/PdfScribe/issues) for the latest.
 
 ## Release notes
+#### v1.4.2
+* Ghostscript 10.08, changed x64 required launch message to not supported (Issue [#61](https://github.com/stchan/PdfScribe/issues/61))
 #### v1.4.1
 * Fix for issue #49 (File extension does not match file type) by @MatteoBattilana (Pull request [#50](https://github.com/stchan/PdfScribe/pull/50))
 #### v1.4.0
