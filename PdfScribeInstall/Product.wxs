@@ -14,7 +14,7 @@
 
 		<!-- Check for x64 -->
 		<util:QueryNativeMachine />
-		<Launch Condition="WIX_NATIVE_MACHINE = &quot;34404&quot;" Message="[ProductName] must be installed on an x64 system."/>
+		<Launch Condition="WIX_NATIVE_MACHINE = &quot;34404&quot;" Message="[ProductName] is not supported on this version of Windows."/>
 		
 		<!-- .NET 4.8 prerequisite -->
 		<PropertyRef Id="WIXNETFX4RELEASEINSTALLED" />
