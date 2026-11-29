@@ -1,0 +1,19 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="PdfScribe/PdfScribe.csproj">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+  <Project Path="PdfScribeInstall/PdfScribeInstall.wixproj" Type="b7dd6f7e-def8-4e67-b5b7-07ef123db6f0">
+    <Platform Solution="*|Any CPU" Project="x64" />
+  </Project>
+  <Project Path="PdfScribeInstallCustomAction/PdfScribeInstallCustomAction.csproj" />
+  <Project Path="PdfScribeTests/PdfScribeTests.csproj">
+    <Build Solution="Release|Any CPU" Project="false" />
+    <Build Solution="Release|x64" Project="false" />
+  </Project>
+</Solution>
