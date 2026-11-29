@@ -1,6 +1,6 @@
 echo off
-if EXIST "%ProgramFiles%\Microsoft Visual Studio\2022\Community\Common7\Tools\VsDevCmd.bat" (
-    call "%ProgramFiles%\Microsoft Visual Studio\2022\Community\Common7\Tools\VsDevCmd.bat"
+if EXIST "%ProgramFiles%\Microsoft Visual Studio\18\Community\Common7\Tools\VsDevCmd.bat" (
+    call "%ProgramFiles%\Microsoft Visual Studio\18\Community\Common7\Tools\VsDevCmd.bat"
     echo on
     msbuild PdfScribe.sln  -t:Rebuild -p:Configuration=Release -r
     if NOT EXIST "publish\signed" mkdir "publish\signed"
