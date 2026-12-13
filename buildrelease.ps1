@@ -43,9 +43,12 @@ if ($sign -ne "" -and $sign -ne $null)
    Remove-Item -LiteralPath "$PSScriptRoot\publish\signed\*" -Force -ErrorAction SilentlyContinue
    Copy-Item "$PSScriptRoot\publish\unsigned\PdfScribe*" -Destination "$PSScriptRoot\publish\signed\" 
    signtool.exe sign /sha1 $sign /t http://time.certum.pl /fd sha256 /v "$PSScriptRoot\publish\signed\*.msi"
+   Set-Location -Path "$PSScriptRoot\publish\signed\"
 }
-
-Set-Location -Path "$PSScriptRoot\publish\signed\"
+else
+{
+    Set-Location -Path "$PSScriptRoot\publish\unsigned\"
+}
 
 # compute hashes of the output
 $outputfiles = Get-ChildItem "."
